@@ -18,7 +18,4 @@ software, and tools for tabletop role-playing games.
 - **Small libraries**: [czech-vocative](https://github.com/granam/czech-vocative) (a Czech name in
   the vocative case) and [doctrineum](https://github.com/doctrineum) (enum types for Doctrine).
 
-Most of my work is in organizations, so the repositories above are a better picture than my own
-ones below.
-
 [jaroslavtyc.com](https://www.jaroslavtyc.com)
